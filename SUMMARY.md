@@ -6,3 +6,4 @@
 * [Mocking dependencies](notes/mocking-dependencies.md)
 * [Turning real traffic into tests](notes/traffic-to-tests.md)
 * [Tools I use](notes/tools-i-use.md)
+* [Checking API behaviour after a refactor](notes/checking-api-after-refactor.md)
