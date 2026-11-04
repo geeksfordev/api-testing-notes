@@ -11,6 +11,7 @@ These are working notes, not a course. I update them when I learn something that
 * [Mocking dependencies](notes/mocking-dependencies.md): why mocks matter and the usual ways to create them
 * [Turning real traffic into tests](notes/traffic-to-tests.md): the record-and-replay approach I use now
 * [Tools I use](notes/tools-i-use.md): my current toolbox, with notes on when I reach for each one
+* [Checking API behaviour after a refactor](notes/checking-api-after-refactor.md): how we proved a big refactor didn't change what clients see
 
 I also write longer posts on my [blog](https://geeksfordev.github.io/).
 
