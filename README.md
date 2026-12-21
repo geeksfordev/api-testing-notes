@@ -12,6 +12,8 @@ These are working notes, not a course. I update them when I learn something that
 * [Turning real traffic into tests](notes/traffic-to-tests.md): the record-and-replay approach I use now
 * [Tools I use](notes/tools-i-use.md): my current toolbox, with notes on when I reach for each one
 * [Checking API behaviour after a refactor](notes/checking-api-after-refactor.md): how we proved a big refactor didn't change what clients see
+* [Deployment strategies cheat sheet](notes/deployment-strategies-cheatsheet.md): recreate, rolling, blue-green, canary and shadow, and when each one goes wrong
+* [Feature flag testing checklist](notes/feature-flag-testing-checklist.md): what I check before merging, testing and rolling out a change behind a flag
 
 I also write longer posts on my [blog](https://geeksfordev.github.io/).
 
