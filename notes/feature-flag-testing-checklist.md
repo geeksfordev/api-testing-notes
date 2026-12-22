@@ -23,7 +23,7 @@ If you're new to [feature flags](https://keploy.io/blog/community/feature-flags)
 ## Rolling out
 
 - [ ] Internal users first.
-- [ ] Then a small percentage of real users. This works a lot like [canary releases](https://keploy.io/blog/community/canary-deployment), except the split happens in code instead of at the load balancer.
+- [ ] Then a small percentage of real users. This works a lot like [canary releases](https://keploy.io/blog/community/deployment-strategies), except the split happens in code instead of at the load balancer.
 - [ ] Error rate, latency and one business metric compared between flag-on and flag-off users.
 - [ ] Someone knows how to switch it off, and it's been tried once.
 
